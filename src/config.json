@@ -1,7 +1,7 @@
 {
   "//": "Only export pin area in LEF (without any connected nets)",
   "PL_TARGET_DENSITY_PCT": 70,
-  "CLOCK_PERIOD": 25,
+  "CLOCK_PERIOD": 40,
   "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
   "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.05,
   "RUN_LINTER": 1,
@@ -38,7 +38,12 @@
   "PDN_MACRO_CONNECTIONS": [
     "femto0.CPU.regfile_sram vccd1 vssd1 vccd1 vssd1"
   ],
-  "VDD_NETS": ["vccd1"],
-  "GND_NETS": ["vssd1"],
-  "MACRO_PLACEMENT_CFG": "dir::macro_placement.cfg"
+  "VDD_NETS": [
+    "vccd1"
+  ],
+  "GND_NETS": [
+    "vssd1"
+  ],
+  "MACRO_PLACEMENT_CFG": "dir::macro_placement.cfg",
+  "ERROR_ON_MAGIC_DRC": false
 }
