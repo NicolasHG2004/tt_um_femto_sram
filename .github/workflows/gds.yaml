@@ -37,6 +37,13 @@ jobs:
       - name: GL test
         uses: TinyTapeout/tt-gds-action/gl_test@ttsky26d
 
+      - name: Guardar netlist post-sintesis
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: netlist-post-sintesis
+          path: test/gate_level_netlist.v
+
   viewer:
     needs: gds
     runs-on: ubuntu-24.04
